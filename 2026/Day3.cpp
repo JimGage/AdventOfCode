@@ -68,4 +68,3 @@ int main()
                    | std::views::join
                    | std::ranges::to<std::set>() ) << std::endl;
 }
-}
